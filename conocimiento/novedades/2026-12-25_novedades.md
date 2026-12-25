@@ -13,46 +13,46 @@ Escaneo automatico de 5 fuentes. 8 entradas en las ultimas 26h, 0 de relevancia 
 
 ## Relevancia media
 
-### OpenAI publica documentación sobre ranking y personalización en ChatGPT Search
+### OpenAI publica criterios de ranking y personalización para ChatGPT Search
 - **Area:** SEO  
 - **Fuente:** Search Engine Roundtable (2026-12-24 07:51)  
-- **Implicacion:** Monitorear cómo ChatGPT Search rankea resultados (criterios de ranking, impacto de historial/memoria del usuario) para evaluar si afecta a visibilidad orgánica y adaptar estrategia de contenido si ChatGPT Search gana tracción en DACH/España/UK. Revisar si requiere optimización específica similar a SGE.  
+- **Implicacion:** Revisar si el sitio web cliente aparece en resultados de ChatGPT Search; ajustar estrategia de contenido si ChatGPT Search captura tráfico significativo en mercados DACH/UK/Spain; monitorizar cómo la personalización y memoria de usuario afecta posicionamiento en esta canal alternativo de descubrimiento  
 - **Enlace:** https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html  
 
-### Google prueba descripciones de anuncios más detalladas y resúmenes en AI Overviews
+### Google Ads prueba descripciones detalladas y resúmenes en formato bullet-point dentro de AI Overviews
 - **Area:** SEA  
 - **Fuente:** Search Engine Roundtable (2026-12-24 07:31)  
-- **Implicacion:** Monitorear impacto en CTR y posicionamiento de anuncios dentro de AI Overviews. Revisar si las ad descriptions actuales son suficientemente diferenciadas cuando Google genera resúmenes automáticos. Preparar variaciones de copy descriptivo si la feature se generaliza.  
+- **Implicacion:** Monitorear rendimiento de ads en AI Overviews; validar si el copy actual se adapta al formato de bullets; potencial necesidad de redactar descriptions más concretas y scanneables. Aún en test, sin fecha de rollout masivo confirmada.  
 - **Enlace:** https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html  
 
-### Google Business Profile permite verificación acelerada de teléfono y email con opción 'Faster'
+### Google Business Profile introduce verificación acelerada de teléfono y email
 - **Area:** SEO  
 - **Fuente:** Search Engine Roundtable (2026-12-24 07:21)  
-- **Implicacion:** Si gestiona GBP para clientes, priorizar números/emails marcados 'Faster' en la verificación para reducir tiempo de activación del perfil. Impacto operativo bajo, solo afecta al flujo administrativo inicial.  
+- **Implicacion:** Al verificar GBP, seleccionar la opción 'Faster' reduce tiempo de confirmación. Relevante si gestionas múltiples perfiles o necesitas activaciones rápidas, pero no afecta estrategia SEO/tracking.  
 - **Enlace:** https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html  
 
 ### Google Merchant Center implementa mejora automática de imágenes de baja resolución en productos
 - **Area:** SEA  
 - **Fuente:** Search Engine Roundtable (2026-12-24 07:11)  
-- **Implicacion:** Revisar feed de productos: Google mejorará automáticamente imágenes de baja resolución. Verificar que el feed cumpla requisitos mínimos de calidad. No requiere acción inmediata si las imágenes son de calidad aceptable, pero monitorear resultados en GMC para detectar cambios en rendimiento de anuncios Shopping.  
-- **Deja obsoleto:** Parcialmente obsoleta la práctica de optimizar manualmente todas las imágenes de baja resolución antes de subir a GMC; Google lo hace automáticamente ahora, aunque no reemplaza la optimización proactiva de imágenes de alta calidad.  
+- **Implicacion:** Revisar calidad de imágenes en feed de productos (Google Shopping). Si están por debajo de estándares, Google las mejorará automáticamente. Validar que los resultados automáticos mantienen la identidad visual del producto y no generan distorsiones. Monitorear performance de anuncios post-implementación.  
+- **Deja obsoleto:** Parcialmente: reduce criticidad de tener que reoptimizar manualmente imágenes de baja calidad antes de subir al feed, pero no elimina la necesidad de imágenes de alta calidad como práctica estándar  
 - **Enlace:** https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html  
 
 ## Relevancia baja
 
-### Google descontinúa el servidor MCP experimental de Search Console
+### Google cierra el servidor MCP experimental de Search Console
 - **Area:** SEO  
 - **Fuente:** Search Engine Roundtable (2026-12-24 17:43)  
 - **Implicacion:** ninguna  
 - **Enlace:** https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html  
 
-### Recapitulatorio de foros de búsqueda sin novedades de producto identificadas
-- **Area:** General  
+### Recapitulativo de foros de búsqueda sin detalles específicos sobre cambios de ChatGPT Search
+- **Area:** SEO  
 - **Fuente:** Search Engine Roundtable (2026-12-24 10:00)  
 - **Implicacion:** ninguna  
 - **Enlace:** https://www.seroundtable.com/recap-12-24-2026-42846.html  
 
-### Google Ads web console añade soporte dark mode (feature UI, sin impacto funcional)
+### Google Ads web interface ahora soporta dark mode
 - **Area:** General  
 - **Fuente:** Search Engine Roundtable (2026-12-24 07:41)  
 - **Implicacion:** ninguna  
