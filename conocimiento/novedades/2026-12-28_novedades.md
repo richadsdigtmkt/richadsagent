@@ -2,45 +2,50 @@
 tema: Novedades del sector
 fecha: 2026-12-28
 fuentes_escaneadas: 5
-novedades: 6
+novedades: 7
 relevancia_alta: 0
 tags: [novedades, general, sea, seo]
 ---
 
 # Novedades del sector - 2026-12-28
 
-Escaneo automatico de 5 fuentes. 6 entradas en las ultimas 26h, 0 de relevancia alta.
+Escaneo automatico de 5 fuentes. 7 entradas en las ultimas 26h, 0 de relevancia alta.
 
 ## Relevancia media
 
-### Pérdida masiva de tráfico de Google Imágenes el 24/02/2026; Google recomienda enfoque en calidad general del sitio
+### Pérdida masiva de tráfico de Google Images en febrero 2026; Google recomienda enfoque en calidad general del sitio
 - **Area:** SEO  
 - **Fuente:** Search Engine Roundtable (2026-12-28 07:21)  
-- **Implicacion:** Auditar presencia en Google Images; verificar si hay penalizaciones o cambios algorítmicos afectando indexación de imágenes; revisar metadatos, atributos alt, structured data y arquitectura de contenido visual. Priorizar calidad general del sitio según indicaciones de Mueller (Core Web Vitals, E-E-A-T, contenido original).  
-- **Deja obsoleto:** Obsoleta la dependencia exclusiva de optimizaciones técnicas de imagen sin considerar calidad integral del dominio.  
+- **Implicacion:** Auditar visibilidad en Google Images de propios clientes (especialmente ecommerce/productos). Revisar metadatos de imágenes, contexto de contenido y autoridad de dominio. No es un cambio de algoritmo anunciado, sino un incidente documentado que sugiere cambios en criterios de ranking de Images. Monitorear si afecta a cuentas propias.  
 - **Enlace:** https://www.seroundtable.com/google-image-traffic-drop-site-quality-42861.html  
 
-### Google implementa autocompletar en AI Overviews y AI Mode para búsquedas de seguimiento
+### Google implementa autocompletado en AI Overviews y AI Mode para búsquedas de seguimiento
 - **Area:** SEO  
 - **Fuente:** Search Engine Roundtable (2026-12-28 07:11)  
-- **Implicacion:** Monitorizar cambios en patrones de query en AI Mode; revisar keyword strategy si tráfico orgánico se desvía hacia búsquedas refinadas mediante autocomplete en AI Overview; ajustar tracking de conversiones si usuarios completan customer journey dentro de AI Mode sin salir a URLs tradicionales  
+- **Implicacion:** Monitorizar si el autocompletado afecta a las queries de long-tail y comportamiento de búsqueda en AI Mode. Revisar si hay cambios en intent detection y oportunidades de keyword targeting en follow-up searches. Bajo impacto inmediato en campañas SEA/SEO existentes.  
 - **Enlace:** https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html  
 
-### Spike de suspensiones en Google Business Profile durante período navideño (desde 23 dic)
+### Pico de suspensiones de Google Business Profiles reportado desde el 23 de diciembre
 - **Area:** SEO  
 - **Fuente:** Search Engine Roundtable (2026-12-27 13:24)  
-- **Implicacion:** Revisar estados de GBP de clientes; validar compliance con políticas (información comercial, horarios, categorías); preparar estrategia de apelación si aplica. Monitorear si continúa post-holidays o es incidente puntual de Google  
+- **Implicacion:** Verificar estado de GBP de clientes locales (DACH, España, UK) en cartera. Si hay suspensiones, revisar cumplimiento de políticas (información ficticia, categoría incorrecta, fotos spam). Preparar documentación para appeals si procede. Monitorear si es fallo técnico temporal o aplicación de políticas.  
 - **Enlace:** https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html  
 
 ## Relevancia baja
 
-### John Mueller sugiere herramientas propias como estrategia contra contenido de afiliación de baja calidad
+### Recopilatorio de updates de Google en 2026: 10 updates confirmados (4 core, 5 spam, 1 Discover)
+- **Area:** SEO  
+- **Fuente:** Search Engine Roundtable (2026-12-28 07:51)  
+- **Implicacion:** ninguna  
+- **Enlace:** https://www.seroundtable.com/google-2026-algorithm-updates-infographic-42801.html  
+
+### Google sugiere usar herramientas propias como estrategia contra contenido afiliado de baja calidad
 - **Area:** SEO  
 - **Fuente:** Search Engine Roundtable (2026-12-28 07:41)  
 - **Implicacion:** ninguna  
 - **Enlace:** https://www.seroundtable.com/tools-affiliate-content-problem-42856.html  
 
-### Caso anecdótico de un usuario que logró insertar un carácter Unicode (cabra) en titular de Google Ads, contraviniendo la política de Google
+### Caso anecdótico de unicode en headline de Google Ads que incumple política existente
 - **Area:** SEA  
 - **Fuente:** Search Engine Roundtable (2026-12-28 07:31)  
 - **Implicacion:** ninguna  
