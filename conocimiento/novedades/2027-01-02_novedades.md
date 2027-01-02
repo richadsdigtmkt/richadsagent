@@ -13,16 +13,15 @@ Escaneo automatico de 5 fuentes. 2 entradas en las ultimas 26h, 0 de relevancia 
 
 ## Relevancia media
 
-### Google guidance sobre herramientas para problemas de contenido affiliado y procedimiento de eliminación de contenido AI
+### Google clarifica procedimientos para removal de contenido AI y gestión de problemas de contenido afiliado
 - **Area:** SEO  
 - **Fuente:** Search Engine Roundtable (2027-01-01 08:01)  
-- **Implicacion:** Revisar estrategia de contenido affiliado; validar si hay contenido AI que requiera eliminación según nuevos criterios de Google; monitorear cambios en políticas de indexación  
-- **Deja obsoleto:** Posibles cambios en validez de estrategias de contenido affiliado antiguo sin diferenciación de valor  
+- **Implicacion:** Revisar estrategia de contenido afiliado actual contra directrices de Google; validar procesos de removal de contenido AI si aplica; monitorear recomendaciones específicas de Mueller sobre tooling  
 - **Enlace:** https://www.seroundtable.com/video-01-01-2027-42882.html  
 
 ## Relevancia baja
 
-### John Mueller disponible en redes el 1 de enero para resolver dudas de SEOs
+### John Mueller disponible para responder preguntas SEO en Año Nuevo 2027
 - **Area:** SEO  
 - **Fuente:** Search Engine Roundtable (2027-01-01 06:35)  
 - **Implicacion:** ninguna  
